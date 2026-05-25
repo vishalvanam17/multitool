@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5174)",
+      "Bash(curl -s http://localhost:5178/)",
+      "Bash(npx tsc *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5178/image-compressor)",
+      "WebFetch(domain:www.photoroom.com)",
+      "WebFetch(domain:www.magnific.com)",
+      "Bash(npm install *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5178/background-remover)",
+      "WebFetch(domain:www.qrcode-monkey.com)",
+      "WebFetch(domain:www.npmjs.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5178/qr-code-generator)",
+      "Bash(npx vite *)",
+      "WebSearch",
+      "Bash(sed -n '2057,2075p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")",
+      "Bash(sed -n '2563,2580p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")",
+      "Bash(sed -n '6920,6932p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")",
+      "Bash(sed -n '7298,7310p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")",
+      "Bash(sed -n '5737,5743p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")",
+      "Bash(sed -n '6272,6278p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")",
+      "Bash(sed -n '4284,4298p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")",
+      "Bash(sed -n '4761,4775p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")",
+      "Bash(sed -n '5288,5302p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")",
+      "Bash(sed -n '6256,6270p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")",
+      "Bash(sed -n '6982,6995p' \"/Users/vishal/Documents/untitled folder 2/tools/ver2/src/index.css\")"
+    ]
+  }
+}
